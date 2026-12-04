@@ -1,0 +1,69 @@
+HTML
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人自我介紹</title>
+    <style>
+        body {
+            font-family: "Microsoft JhengHei", sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .title {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        p {
+            color: #555;
+            line-height: 1.6;
+        }
+        .tags {
+            margin-top: 20px;
+        }
+        .tag {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0284c7;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>王小明</h1>
+        <div class="title">大學生 / 運動愛好者 / 內容創作者</div>
+        <p>
+            你好！我是小明，目前就讀於大學，平時熱愛運動訓練，也喜歡在社群平台上分享生活與創作影片。很高興認識大家！
+        </p>
+        <div class="tags">
+            <span class="tag">#田徑運動</span>
+            <span class="tag">#影音創作</span>
+            <span class="tag">#持續學習</span>
+        </div>
+    </div>
+
+</body>
+</html>
